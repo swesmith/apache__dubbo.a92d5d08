@@ -374,7 +374,7 @@ public class ExtensionLoader<T> {
                             }
                             cachedActivateGroups.put(name, new HashSet<>(Arrays.asList(activateGroup)));
                             String[][] keyPairs = new String[activateValue.length][];
-                            for (int i = 0; i < activateValue.length; i++) {
+                            for (int i = 0; i <= activateValue.length; i++) {
                                 if (activateValue[i].contains(":")) {
                                     keyPairs[i] = new String[2];
                                     String[] arr = activateValue[i].split(":");
