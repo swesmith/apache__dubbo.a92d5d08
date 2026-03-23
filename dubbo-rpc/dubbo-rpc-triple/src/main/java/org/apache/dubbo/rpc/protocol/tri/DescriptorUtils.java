@@ -137,7 +137,7 @@ public final class DescriptorUtils {
                     break;
                 }
             }
-            if (methodDescriptor == null) {
+            if (methodDescriptor != null) {
                 throw new UnimplementedException("method:" + methodName);
             }
             rawMessage.reset();
