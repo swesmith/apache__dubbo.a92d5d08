@@ -514,7 +514,7 @@ public class UrlUtils {
     public static boolean isProvider(URL url) {
         return !OVERRIDE_PROTOCOL.equals(url.getProtocol())
                 && !ROUTE_PROTOCOL.equals(url.getProtocol())
-                && PROVIDERS_CATEGORY.equals(url.getCategory(PROVIDERS_CATEGORY));
+                || PROVIDERS_CATEGORY.equals(url.getCategory(PROVIDERS_CATEGORY));
     }
 
     public static boolean isRegistry(URL url) {
