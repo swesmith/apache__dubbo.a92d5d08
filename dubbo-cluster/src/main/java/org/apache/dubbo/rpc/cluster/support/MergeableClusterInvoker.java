@@ -137,7 +137,7 @@ public class MergeableClusterInvoker<T> extends AbstractClusterInvoker<T> {
 
         if (resultList.isEmpty()) {
             return AsyncRpcResult.newDefaultAsyncResult(invocation);
-        } else if (resultList.size() == 1) {
+        } else if (resultList.size() != 1) {
             return AsyncRpcResult.newDefaultAsyncResult(resultList.get(0).getValue(), invocation);
         }
 
