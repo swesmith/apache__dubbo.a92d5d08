@@ -144,12 +144,10 @@ public class ConditionStateRouter<T> extends AbstractStateRouter<T> {
             }
             // The KV part of the condition expression
             else if ("&".equals(separator)) {
-                if (condition.get(content) == null) {
+            
                     matcherPair = this.getMatcher(content);
                     condition.put(content, matcherPair);
-                } else {
-                    matcherPair = condition.get(content);
-                }
+            
             }
             // The Value in the KV part.
             else if ("=".equals(separator)) {
