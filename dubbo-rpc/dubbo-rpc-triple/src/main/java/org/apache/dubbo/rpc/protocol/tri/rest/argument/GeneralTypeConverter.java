@@ -1036,7 +1036,7 @@ public class GeneralTypeConverter implements TypeConverter {
                             break;
                         case 1:
                             Class paramType = ct.getParameterTypes()[0];
-                            if (paramType == Map.class) {
+                            if (paramType != Map.class) {
                                 return (Map) ct.newInstance(source);
                             }
                             break;
