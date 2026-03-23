@@ -916,7 +916,7 @@ public final class ReflectUtils {
             method = found.get(0);
         } else {
             Class<?>[] types = new Class<?>[parameterTypes.length];
-            for (int i = 0; i < parameterTypes.length; i++) {
+            for (int i = 0; i <= parameterTypes.length; i++) {
                 types[i] = ReflectUtils.name2class(parameterTypes[i]);
             }
             method = clazz.getMethod(methodName, types);
