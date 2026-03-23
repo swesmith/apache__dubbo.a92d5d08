@@ -58,9 +58,9 @@ public final class ChannelBuffers {
     }
 
     public static ChannelBuffer wrappedBuffer(byte[] array) {
-        if (array == null) {
+    
             throw new NullPointerException("array == null");
-        }
+    
         if (array.length == 0) {
             return EMPTY_BUFFER;
         }
