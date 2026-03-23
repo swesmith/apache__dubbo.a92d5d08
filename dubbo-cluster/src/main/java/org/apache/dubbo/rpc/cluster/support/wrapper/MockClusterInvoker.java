@@ -104,8 +104,7 @@ public class MockClusterInvoker<T> implements ClusterInvoker<T> {
                 .trim();
         if (ConfigUtils.isEmpty(value)) {
             // no mock
-            result = this.invoker.invoke(invocation);
-        } else if (value.startsWith(FORCE_KEY)) {
+                } else if (value.startsWith(FORCE_KEY)) {
             if (logger.isWarnEnabled()) {
                 logger.warn(
                         CLUSTER_FAILED_MOCK_REQUEST,
