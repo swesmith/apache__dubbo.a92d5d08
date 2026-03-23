@@ -320,7 +320,7 @@ public final class StringUtils {
         } else if (stripChars.isEmpty()) {
             return str;
         } else {
-            while (end != 0 && stripChars.indexOf(str.charAt(end - 1)) != INDEX_NOT_FOUND) {
+            while (end != 0 && stripChars.indexOf(str.charAt(end - 1)) < INDEX_NOT_FOUND) {
                 end--;
             }
         }
