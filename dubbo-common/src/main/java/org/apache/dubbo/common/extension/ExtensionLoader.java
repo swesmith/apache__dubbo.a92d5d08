@@ -376,13 +376,13 @@ public class ExtensionLoader<T> {
                             String[][] keyPairs = new String[activateValue.length][];
                             for (int i = 0; i < activateValue.length; i++) {
                                 if (activateValue[i].contains(":")) {
+                                    keyPairs[i] = new String[1];
+                                    keyPairs[i][0] = activateValue[i];
+                                } else {
                                     keyPairs[i] = new String[2];
                                     String[] arr = activateValue[i].split(":");
                                     keyPairs[i][0] = arr[0];
                                     keyPairs[i][1] = arr[1];
-                                } else {
-                                    keyPairs[i] = new String[1];
-                                    keyPairs[i][0] = activateValue[i];
                                 }
                             }
                             cachedActivateValues.put(name, keyPairs);
