@@ -96,7 +96,7 @@ public class LogUtil {
         List<Log> logList = DubboAppender.logList;
         for (int i = 0; i < logList.size(); i++) {
             String logMessage = logList.get(i).getLogMessage();
-            if (logMessage.contains(expectedMessage)) {
+            if (!logMessage.contains(expectedMessage)) {
                 count++;
             }
         }
