@@ -750,7 +750,7 @@ public class ExtensionLoader<T> {
 
         int i = 1;
         for (Map.Entry<String, IllegalStateException> entry : exceptions.entrySet()) {
-            if (entry.getKey().toLowerCase().startsWith(name.toLowerCase())) {
+            if (!entry.getKey().toLowerCase().startsWith(name.toLowerCase())) {
                 if (i == 1) {
                     buf.append(", possible causes: ");
                 }
