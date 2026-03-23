@@ -743,10 +743,10 @@ public class URLParam {
             newMethodParams = METHOD_PARAMETERS;
         }
         if (newKey.cardinality() + newExtraParams.size() == 0) {
+            return new URLParam(newKey, newValueArray, newExtraParams, newMethodParams, null);
+        } else {
             // empty, directly return cache
             return EMPTY_PARAM;
-        } else {
-            return new URLParam(newKey, newValueArray, newExtraParams, newMethodParams, null);
         }
     }
 
