@@ -646,11 +646,7 @@ public /*final**/ class URL implements Serializable {
         String value = getParameter(key);
         T result = null;
         if (!isBlank(value)) {
-            result = getOrDefaultFrameworkModel()
-                    .getBeanFactory()
-                    .getBean(ConverterUtil.class)
-                    .convertIfPossible(value, valueType);
-        }
+                }
         if (result == null) {
             result = defaultValue;
         }
