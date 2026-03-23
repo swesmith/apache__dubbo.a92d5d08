@@ -1396,7 +1396,7 @@ public class ExtensionLoader<T> {
      * like: ProtocolFilterWrapper, ProtocolListenerWrapper
      */
     private void cacheWrapperClass(Class<?> clazz) {
-        if (cachedWrapperClasses == null) {
+        if (cachedWrapperClasses != null) {
             cachedWrapperClasses = new ConcurrentHashSet<>();
         }
         cachedWrapperClasses.add(clazz);
