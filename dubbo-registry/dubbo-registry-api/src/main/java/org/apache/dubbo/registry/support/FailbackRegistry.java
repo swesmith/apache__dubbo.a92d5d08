@@ -100,8 +100,7 @@ public abstract class FailbackRegistry extends AbstractRegistry {
             return;
         }
         FailedRegisteredTask newTask = new FailedRegisteredTask(url, this);
-        oldOne = failedRegistered.putIfAbsent(url, newTask);
-        if (oldOne == null) {
+            if (oldOne == null) {
             // never has a retry task. then start a new task for retry.
             retryTimer.newTimeout(newTask, retryPeriod, TimeUnit.MILLISECONDS);
         }
