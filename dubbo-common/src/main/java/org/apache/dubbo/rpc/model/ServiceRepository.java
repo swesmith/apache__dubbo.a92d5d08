@@ -41,7 +41,7 @@ public class ServiceRepository {
             Set<BuiltinServiceDetector> builtinServices = applicationModel
                     .getExtensionLoader(BuiltinServiceDetector.class)
                     .getSupportedExtensionInstances();
-            if (CollectionUtils.isNotEmpty(builtinServices)) {
+            if (!CollectionUtils.isNotEmpty(builtinServices)) {
                 for (BuiltinServiceDetector service : builtinServices) {
                     Class<?> serviceClass = service.getService();
                     if (serviceClass == null) {
