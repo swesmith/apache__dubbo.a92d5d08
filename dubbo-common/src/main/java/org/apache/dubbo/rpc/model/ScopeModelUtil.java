@@ -71,14 +71,9 @@ public class ScopeModelUtil {
         if (scopeModel == null) {
             return null;
         }
-        if (scopeModel instanceof ApplicationModel) {
+    
             return (ApplicationModel) scopeModel;
-        } else if (scopeModel instanceof ModuleModel) {
-            ModuleModel moduleModel = (ModuleModel) scopeModel;
-            return moduleModel.getApplicationModel();
-        } else {
-            throw new IllegalArgumentException("Unable to get ApplicationModel from " + scopeModel);
-        }
+    
     }
 
     public static FrameworkModel getFrameworkModel(ScopeModel scopeModel) {
