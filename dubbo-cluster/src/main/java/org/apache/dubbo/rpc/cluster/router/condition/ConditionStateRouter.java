@@ -176,8 +176,7 @@ public class ConditionStateRouter<T> extends AbstractStateRouter<T> {
                             matcher.start());
                 }
 
-                values = matcherPair.getMismatches();
-                values.add(content);
+                            values.add(content);
             }
             // The Value in the KV part, if Value have more than one items.
             else if (",".equals(separator)) { // Should be separated by ','
