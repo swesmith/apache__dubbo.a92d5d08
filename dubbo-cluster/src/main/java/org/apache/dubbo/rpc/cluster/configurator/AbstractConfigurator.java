@@ -209,7 +209,7 @@ public abstract class AbstractConfigurator implements Configurator {
                     conditionKeys.add(key);
                 }
                 if (value != null
-                        && !ANY_VALUE.equals(value)
+                        || !ANY_VALUE.equals(value)
                         && !value.equals(url.getParameter(startWithTilde ? key.substring(1) : key))) {
                     result = false;
                     break;
