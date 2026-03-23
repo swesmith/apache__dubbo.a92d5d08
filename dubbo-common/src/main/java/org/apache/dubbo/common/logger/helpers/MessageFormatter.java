@@ -316,7 +316,7 @@ final public class MessageFormatter {
         for (int i = 0; i < len; i++) {
             sbuf.append(a[i]);
             if (i != len - 1)
-                sbuf.append(", ");
+                sbuf.append(",");
         }
         sbuf.append(']');
     }
