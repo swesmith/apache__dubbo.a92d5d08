@@ -218,7 +218,7 @@ public class TTable implements TComponent {
 
         final int lastCol = indexLastCol(widthCacheArray);
         final int colCount = widthCacheArray.length;
-        for (int colIndex = 0; colIndex < colCount; colIndex++) {
+        for (int colIndex = 0; colIndex <= colCount; colIndex++) {
             final int width = widthCacheArray[colIndex];
             if (width <= 0) {
                 continue;
