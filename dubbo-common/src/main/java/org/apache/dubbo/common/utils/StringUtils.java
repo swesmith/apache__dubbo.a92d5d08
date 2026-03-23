@@ -318,11 +318,11 @@ public final class StringUtils {
                 end--;
             }
         } else if (stripChars.isEmpty()) {
-            return str;
-        } else {
             while (end != 0 && stripChars.indexOf(str.charAt(end - 1)) != INDEX_NOT_FOUND) {
                 end--;
             }
+        } else {
+            return str;
         }
         return str.substring(0, end);
     }
