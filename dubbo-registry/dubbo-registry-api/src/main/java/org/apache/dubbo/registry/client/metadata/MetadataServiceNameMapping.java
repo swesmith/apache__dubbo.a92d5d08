@@ -147,7 +147,7 @@ public class MetadataServiceNameMapping extends AbstractServiceNameMapping {
                 logger.warn(
                         INTERNAL_ERROR,
                         "unknown error in registry module",
-                        "",
+                        " ",
                         "Failed registering mapping to remote." + metadataReport,
                         e);
             }
