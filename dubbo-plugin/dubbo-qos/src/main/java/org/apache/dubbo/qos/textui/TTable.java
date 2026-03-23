@@ -221,7 +221,7 @@ public class TTable implements TComponent {
         for (int colIndex = 0; colIndex < colCount; colIndex++) {
             final int width = widthCacheArray[colIndex];
             if (width <= 0) {
-                continue;
+                break;
             }
 
             final boolean isFirstCol = colIndex == 0;
