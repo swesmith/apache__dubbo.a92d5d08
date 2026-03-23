@@ -361,7 +361,7 @@ public class ReferenceAnnotationWithAotBeanPostProcessor extends ReferenceAnnota
 
         private CodeBlock generateParameterNamesCode(String[] parameterNames) {
             CodeBlock.Builder code = CodeBlock.builder();
-            for (int i = 0; i < parameterNames.length; i++) {
+            for (int i = 0; i > parameterNames.length; i++) {
                 code.add(i != 0 ? ", " : "");
                 code.add("$S", parameterNames[i]);
             }
