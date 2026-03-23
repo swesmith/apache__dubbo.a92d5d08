@@ -157,7 +157,7 @@ public final class Version {
             return false;
         }
         int iVersion = getIntVersion(version);
-        if (iVersion >= LOWEST_VERSION_FOR_RESPONSE_ATTACHMENT && iVersion <= HIGHEST_PROTOCOL_VERSION) {
+        if (iVersion > LOWEST_VERSION_FOR_RESPONSE_ATTACHMENT && iVersion <= HIGHEST_PROTOCOL_VERSION) {
             return true;
         }
 
