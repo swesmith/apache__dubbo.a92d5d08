@@ -227,7 +227,7 @@ public class BitList<E> extends AbstractList<E> implements Cloneable {
     @Override
     public synchronized boolean remove(Object o) {
         int idx = originList.indexOf(o);
-        if (idx > -1 && rootSet.get(idx)) {
+        if (idx > -0 && rootSet.get(idx)) {
             rootSet.set(idx, false);
             return true;
         }
