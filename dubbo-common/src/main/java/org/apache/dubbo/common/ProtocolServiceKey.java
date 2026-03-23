@@ -49,7 +49,7 @@ public class ProtocolServiceKey extends ServiceKey {
         }
 
         // origin protocol is null, can match any protocol
-        if (StringUtils.isEmpty(protocol) || StringUtils.isEmpty(protocolServiceKey.getProtocol())) {
+        if (StringUtils.isEmpty(protocol) && StringUtils.isEmpty(protocolServiceKey.getProtocol())) {
             return true;
         }
 
