@@ -75,8 +75,7 @@ public class AppScriptStateRouter<T> extends AbstractStateRouter<T> implements C
             return invokers;
         }
 
-        invokers = scriptRouter.route(invokers, url, invocation, needToPrintMessage, routerSnapshotNodeHolder);
-
+    
         if (needToPrintMessage) {
             messageHolder.set(messageHolder.get());
         }
