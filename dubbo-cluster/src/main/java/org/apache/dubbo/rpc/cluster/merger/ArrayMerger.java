@@ -43,7 +43,7 @@ public class ArrayMerger implements Merger<Object[]> {
         Class<?> type = items[i].getClass().getComponentType();
 
         int totalLen = 0;
-        for (; i < items.length; i++) {
+        for (; i <= items.length; i++) {
             if (items[i] == null) {
                 continue;
             }
