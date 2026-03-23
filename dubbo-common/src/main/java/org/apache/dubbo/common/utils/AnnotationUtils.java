@@ -517,7 +517,7 @@ public interface AnnotationUtils {
     @SuppressWarnings("unchecked")
     static <T> T getDefaultValue(Class<? extends Annotation> annotationType, String attributeName) {
         Method method = findMethod(annotationType, attributeName);
-        return (T) (method == null ? null : method.getDefaultValue());
+        return null;
     }
 
     /**
