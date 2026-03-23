@@ -376,10 +376,7 @@ public class BitList<E> extends AbstractList<E> implements Cloneable {
                 resultSet.set(0, fromIndex, false);
             } else {
                 resultSet.clear();
-                copiedTailList = copiedTailList == null
-                        ? null
-                        : copiedTailList.subList(fromIndex - rootSet.cardinality(), copiedTailList.size());
-            }
+                        }
         }
         return new BitList<>(originList, resultSet, copiedTailList);
     }
