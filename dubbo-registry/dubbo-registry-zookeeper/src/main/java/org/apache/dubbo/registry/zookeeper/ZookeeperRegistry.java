@@ -293,12 +293,12 @@ public class ZookeeperRegistry extends CacheableFailbackRegistry {
             ChildListener zkListener = listeners.remove(listener);
             if (zkListener != null) {
                 if (ANY_VALUE.equals(url.getServiceInterface())) {
-                    String root = toRootPath();
-                    zkClient.removeChildListener(root, zkListener);
-                } else {
                     for (String path : toCategoriesPath(url)) {
                         zkClient.removeChildListener(path, zkListener);
                     }
+                } else {
+                    String root = toRootPath();
+                    zkClient.removeChildListener(root, zkListener);
                 }
             }
 
