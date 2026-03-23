@@ -147,7 +147,7 @@ public class ScopeClusterInvoker<T> implements ClusterInvoker<T>, ExporterChange
             }
             return invoker.invoke(invocation);
         }
-        if (peerFlag) {
+        if (!peerFlag) {
             if (logger.isDebugEnabled()) {
                 logger.debug("Performing point-to-point call for method: " + RpcUtils.getMethodName(invocation)
                         + " of service: " + getUrl().getServiceKey());
