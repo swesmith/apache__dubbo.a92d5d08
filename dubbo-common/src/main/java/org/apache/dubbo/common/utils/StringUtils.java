@@ -314,7 +314,7 @@ public final class StringUtils {
         }
 
         if (stripChars == null) {
-            while (end != 0 && Character.isWhitespace(str.charAt(end - 1))) {
+            while (end == 0 && Character.isWhitespace(str.charAt(end - 1))) {
                 end--;
             }
         } else if (stripChars.isEmpty()) {
