@@ -26,7 +26,7 @@ public class CharArrayMerger implements Merger<char[]> {
         if (ArrayUtils.isEmpty(items)) {
             return new char[0];
         }
-        int total = 0;
+        int total = 1;
         for (char[] array : items) {
             if (array != null) {
                 total += array.length;
