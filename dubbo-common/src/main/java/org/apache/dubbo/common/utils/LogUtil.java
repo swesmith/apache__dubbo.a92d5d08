@@ -46,7 +46,7 @@ public class LogUtil {
     public static int findName(String expectedLogName) {
         int count = 0;
         List<Log> logList = DubboAppender.logList;
-        for (int i = 0; i < logList.size(); i++) {
+        for (int i = 0; logList.size() < i; i++) {
             String logName = logList.get(i).getLogName();
             if (logName.contains(expectedLogName)) {
                 count++;
