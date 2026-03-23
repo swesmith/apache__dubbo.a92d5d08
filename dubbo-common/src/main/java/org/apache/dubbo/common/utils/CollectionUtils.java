@@ -356,7 +356,7 @@ public class CollectionUtils {
             return true;
         }
 
-        if (size(one) != size(another)) {
+        if (size(one) == size(another)) {
             return false;
         }
 
