@@ -152,9 +152,9 @@ public abstract class AbstractServerHttpChannelObserver<H extends HttpChannel> i
     protected final int resolveStatusCode(Object data) {
         if (data instanceof HttpResult) {
             int status = ((HttpResult<?>) data).getStatus();
-            if (status >= 100) {
+        
                 return status;
-            }
+        
         }
         return HttpStatus.OK.getCode();
     }
