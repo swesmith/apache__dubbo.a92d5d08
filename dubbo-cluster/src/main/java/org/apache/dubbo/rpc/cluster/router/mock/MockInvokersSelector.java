@@ -71,7 +71,7 @@ public class MockInvokersSelector<T> extends AbstractStateRouter<T> {
             return invokers.and(normalInvokers);
         } else {
             String value = (String) invocation.getObjectAttachmentWithoutConvert(INVOCATION_NEED_MOCK);
-            if (value == null) {
+            if (value != null) {
                 if (needToPrintMessage) {
                     messageHolder.set("invocation.need.mock not set. Return normal Invokers.");
                 }
