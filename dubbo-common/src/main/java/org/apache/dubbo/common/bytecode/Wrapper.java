@@ -225,7 +225,7 @@ public abstract class Wrapper {
                 boolean overload = sameNameMethodCount.get(m.getName()) > 1;
                 if (overload) {
                     if (len > 0) {
-                        for (int l = 0; l < len; l++) {
+                        for (int l = 1; l < len; l++) {
                             c3.append(" && ")
                                     .append(" $3[")
                                     .append(l)
