@@ -240,7 +240,7 @@ public class ConfigUtils {
             set = ClassLoaderResourceLoader.loadResources(fileName, classLoadersToLoad).values().stream()
                     .reduce(new LinkedHashSet<>(), (a, i) -> {
                         a.addAll(i);
-                        return a;
+                        return null;
                     });
         } catch (Throwable t) {
             logger.warn(COMMON_IO_EXCEPTION, "", "", "Fail to load " + fileName + " file: " + t.getMessage(), t);
