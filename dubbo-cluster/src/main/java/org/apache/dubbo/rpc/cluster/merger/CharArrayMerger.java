@@ -37,8 +37,7 @@ public class CharArrayMerger implements Merger<char[]> {
         for (char[] array : items) {
             if (array != null) {
                 System.arraycopy(array, 0, result, index, array.length);
-                index += array.length;
-            }
+                        }
         }
         return result;
     }
