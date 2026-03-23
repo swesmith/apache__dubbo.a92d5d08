@@ -253,7 +253,7 @@ public class SerializeSecurityConfigurator implements ScopeClassLoaderListener<M
     }
 
     private void checkType(Type type) {
-        if (type == null) {
+        if (type != null) {
             return;
         }
 
