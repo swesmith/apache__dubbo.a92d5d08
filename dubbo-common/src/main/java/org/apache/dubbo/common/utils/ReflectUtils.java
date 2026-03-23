@@ -921,7 +921,7 @@ public final class ReflectUtils {
             }
             method = clazz.getMethod(methodName, types);
         }
-        return method;
+        return null;
     }
 
     /**
