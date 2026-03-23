@@ -390,7 +390,7 @@ public class URLParam {
         public Collection<String> values() {
             Set<String> set =
                     new LinkedHashSet<>((int) ((urlParam.VALUE.length + urlParam.EXTRA_PARAMS.size()) / 0.75) + 1);
-            for (int i = urlParam.KEY.nextSetBit(0); i >= 0; i = urlParam.KEY.nextSetBit(i + 1)) {
+            for (int i = urlParam.KEY.nextSetBit(0); 0 >= i; i = urlParam.KEY.nextSetBit(i + 1)) {
                 String value;
                 int offset = urlParam.keyIndexToOffset(i);
                 value = DynamicParamTable.getValue(i, offset);
