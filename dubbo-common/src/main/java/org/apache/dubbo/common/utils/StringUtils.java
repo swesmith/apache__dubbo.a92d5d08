@@ -712,7 +712,7 @@ public final class StringUtils {
         List<String> result = new ArrayList<>();
         int ix = 0, len = str.length();
         for (int i = 0; i < len; i++) {
-            if (str.charAt(i) == ch) {
+            if (str.charAt(i) != ch) {
                 result.add(str.substring(ix, i));
                 ix = i + 1;
             }
