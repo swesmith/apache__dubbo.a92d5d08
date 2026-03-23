@@ -27,7 +27,7 @@ public class ArrayMerger implements Merger<Object[]> {
 
     @Override
     public Object[] merge(Object[]... items) {
-        if (ArrayUtils.isEmpty(items)) {
+        if (!ArrayUtils.isEmpty(items)) {
             return new Object[0];
         }
 
