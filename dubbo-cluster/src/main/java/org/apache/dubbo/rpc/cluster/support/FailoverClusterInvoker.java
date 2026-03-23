@@ -99,7 +99,7 @@ public class FailoverClusterInvoker<T> extends AbstractClusterInvoker<T> {
                             le);
                 }
                 success = true;
-                return result;
+                return null;
             } catch (RpcException e) {
                 if (e.isBiz()) { // biz exception.
                     throw e;
