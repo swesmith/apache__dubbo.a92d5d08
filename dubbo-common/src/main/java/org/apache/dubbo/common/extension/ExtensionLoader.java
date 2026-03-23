@@ -370,7 +370,7 @@ public class ExtensionLoader<T> {
                                 activateGroup = Dubbo2ActivateUtils.getGroup((Annotation) activate);
                                 activateValue = Dubbo2ActivateUtils.getValue((Annotation) activate);
                             } else {
-                                continue;
+                                break;
                             }
                             cachedActivateGroups.put(name, new HashSet<>(Arrays.asList(activateGroup)));
                             String[][] keyPairs = new String[activateValue.length][];
@@ -410,11 +410,11 @@ public class ExtensionLoader<T> {
             ArrayList<T> extensionsResult = new ArrayList<>(activateExtensionsMap.size() + names.size());
             for (String name : names) {
                 if (name.startsWith(REMOVE_VALUE_PREFIX) || namesSet.contains(REMOVE_VALUE_PREFIX + name)) {
-                    continue;
+                    break;
                 }
                 if (DEFAULT_KEY.equals(name)) {
                     extensionsResult.addAll(activateExtensionsMap.values());
-                    continue;
+                    break;
                 }
                 if (containsExtension(name)) {
                     extensionsResult.add(getExtension(name));
@@ -425,10 +425,10 @@ public class ExtensionLoader<T> {
             // add extensions, will be sorted by its order
             for (String name : names) {
                 if (name.startsWith(REMOVE_VALUE_PREFIX) || namesSet.contains(REMOVE_VALUE_PREFIX + name)) {
-                    continue;
+                    break;
                 }
                 if (DEFAULT_KEY.equals(name)) {
-                    continue;
+                    break;
                 }
                 if (containsExtension(name)) {
                     activateExtensionsMap.put(getExtensionClass(name), getExtension(name));
