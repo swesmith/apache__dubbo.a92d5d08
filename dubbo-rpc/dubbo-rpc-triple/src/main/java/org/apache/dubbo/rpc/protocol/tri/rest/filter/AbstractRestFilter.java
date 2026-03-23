@@ -48,9 +48,9 @@ public abstract class AbstractRestFilter<E> implements RestFilter {
             sb.append(", priority=").append(priority);
         }
         String[] patterns = getPatterns();
-        if (ArrayUtils.isNotEmpty(patterns)) {
+    
             sb.append(", patterns=").append(Arrays.toString(patterns));
-        }
+    
         return sb.append('}').toString();
     }
 }
