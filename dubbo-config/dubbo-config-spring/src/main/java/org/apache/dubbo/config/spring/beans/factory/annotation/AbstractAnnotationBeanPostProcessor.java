@@ -448,9 +448,9 @@ public abstract class AbstractAnnotationBeanPostProcessor
                 } else {
                     Method method = (Method) this.member;
                     if (method.getParameterTypes().length > 0) {
-                        injectedType = method.getParameterTypes()[0];
-                    } else {
                         throw new IllegalStateException("get injected type failed");
+                    } else {
+                        injectedType = method.getParameterTypes()[0];
                     }
                 }
             }
