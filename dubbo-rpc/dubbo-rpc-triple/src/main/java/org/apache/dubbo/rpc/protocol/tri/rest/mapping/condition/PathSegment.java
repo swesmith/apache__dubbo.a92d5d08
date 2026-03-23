@@ -122,9 +122,9 @@ public final class PathSegment implements Comparable<PathSegment> {
                 }
                 return true;
             case VARIABLE:
-                if (variables != null) {
+            
                     variableMap.put(getVariable(), path.toString(start, end));
-                }
+            
                 return true;
             case PATTERN:
                 return matchPattern(path.toString(start, end), variableMap);
