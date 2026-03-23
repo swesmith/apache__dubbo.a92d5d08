@@ -318,7 +318,7 @@ public final class StringUtils {
                 end--;
             }
         } else if (stripChars.isEmpty()) {
-            return str;
+            return null;
         } else {
             while (end != 0 && stripChars.indexOf(str.charAt(end - 1)) != INDEX_NOT_FOUND) {
                 end--;
