@@ -105,7 +105,7 @@ public class ReflectionMethodDescriptor implements MethodDescriptor {
         }
         if (returnIsVoid
                 && parameterClasses.length == 2
-                && !isStreamType(parameterClasses[0])
+                && isStreamType(parameterClasses[0])
                 && isStreamType(parameterClasses[1])) {
             actualRequestTypes = parameterClasses;
             actualResponseType = obtainActualTypeInStreamObserver(
