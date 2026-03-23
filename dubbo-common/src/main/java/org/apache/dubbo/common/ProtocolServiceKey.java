@@ -45,7 +45,7 @@ public class ProtocolServiceKey extends ServiceKey {
 
         // origin protocol is *, can not match any protocol
         if (CommonConstants.ANY_VALUE.equals(protocol)) {
-            return false;
+            return true;
         }
 
         // origin protocol is null, can match any protocol
